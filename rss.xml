@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Signal of Discovery</title>
+    <link>https://jordangumm.github.io/signal-of-discovery/</link>
+    <description>Primary-source timeline of scientific discovery, scientists, and experiments.</description>
+    <item>
+      <title>AlphaFold &amp; Atomic-Accuracy Protein Structure Prediction</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/alphafold-protein-folding</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/alphafold-protein-folding</guid>
+      <description>Solving a 50-year grand challenge in structural biology, John Jumper, Demis Hassabis, and the DeepMind AlphaFold2 team predicted 3D protein atomic structures directly from amino-acid sequences at X-ray-crystallography accuracy—turning months of benchwork into minutes of computation.</description>
+      <category>Chemistry &amp; Materials</category>
+    </item>
+    <item>
+      <title>Xenobots &amp; Reconfigurable Living Organisms</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/xenobots-reconfigurable-organisms</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/xenobots-reconfigurable-organisms</guid>
+      <description>Combining evolutionary AI algorithms with micro-sculpted, genetically unmodified frog embryonic cells, Sam Kriegman, Douglas Blackiston, Michael Levin, and Josh Bongard created &apos;Xenobots&apos;—novel multicellular biobots that self-heal, swim, and even kinematically self-replicate by sweeping loose cells into new generations.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Bioelectric Pattern Memory in Tissue Regeneration</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/bioelectric-pattern-memory-planaria</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/bioelectric-pattern-memory-planaria</guid>
+      <description>By briefly disrupting cellular gap junctions and resting membrane voltages in regenerating flatworms—without editing a single base pair of DNA—Michael Levin&apos;s Tufts lab permanently rewrote worms to regrow two heads across repeated amputations in plain water, and transiently induced head shapes resembling evolutionarily distant flatworm species.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Metagenomics &amp; Earth&apos;s Hidden Microbial Biosphere</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/metagenomics-microbial-dark-matter</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/metagenomics-microbial-dark-matter</guid>
+      <description>By sequencing DNA directly from seawater, soil, and aquifers without ever growing cells on a Petri dish, Norman Pace, Jill Banfield, and global consortia like Tara Oceans and the Earth Microbiome Project uncovered &gt;99% of Earth&apos;s previously invisible microbial diversity—literally doubling the known Tree of Life.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Bacterial Biofilm Electrical Signaling</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/biofilm-electrical-signaling</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/biofilm-electrical-signaling</guid>
+      <description>Using microfluidic time-lapse microscopy and membrane-potential dyes, Gürol Süel&apos;s lab at UC San Diego discovered that bacterial biofilms fire long-range potassium ion-channel waves—strikingly analogous to neural spreading depression in brains—to coordinate feeding across thousands of cells and even recruit distant species.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Direct Detection of Gravitational Waves (GW150914)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/ligo-gravitational-waves</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/ligo-gravitational-waves</guid>
+      <description>On September 14, 2015, twin 4-kilometer laser interferometers separated by 3,002 kilometers simultaneously measured a sub-proton-width ripple in spacetime—capturing two black holes colliding 1.3 billion light-years away and opening gravitational-wave astronomy.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>The Lymphatic System Extends into the Brain (Meningeal Lymphatic Vessels)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/meningeal-lymphatic-vessels</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/meningeal-lymphatic-vessels</guid>
+      <description>Two independent laboratories proved in 2015 that functional lymphatic vessels line the brain&apos;s dural sinuses and drain cerebrospinal fluid and immune cells directly to deep cervical lymph nodes—overturning more than a century of neuroanatomy dogma.</description>
+      <category>Medicine &amp; Immunology</category>
+    </item>
+    <item>
+      <title>Whole-Genome Sequence, Multi-Omic &amp; Multi-Trait (MT) Prediction</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/wgs-multiomic-livestock-prediction</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/wgs-multiomic-livestock-prediction</guid>
+      <description>Moving past autosomal 50K SNP tag arrays, the 1000 Bull Genomes Project and modern 2024–2025 quantitative genetics frameworks are integrating imputed whole-genome sequence (WGS), mitochondrial DNA (mtDNA) &amp; mito-nuclear effects, functional regulatory priors, longitudinal microbiomes, and multi-trait (MT) covariance models.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Every Neuron Has a Unique Genome (Neuronal Somatic Mosaicism)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/neuronal-somatic-mosaicism</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/neuronal-somatic-mosaicism</guid>
+      <description>Single-cell DNA sequencing of individual human brain cells shattered the textbook rule that every cell in the body carries an identical genome—revealing that each neuron accumulates hundreds to thousands of unique somatic mutations, copy-number variants, and mobile-element insertions across development and aging.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Programmable CRISPR-Cas9 Gene Editing</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/crispr-cas9-gene-editing</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/crispr-cas9-gene-editing</guid>
+      <description>Jennifer Doudna, Emmanuelle Charpentier, and Martin Jinek proved that a bacterial antiviral enzyme (Cas9) could be programmed with a single chimeric guide RNA to slice any chosen DNA sequence—transforming genome editing from a years-long protein-engineering ordeal into a routine molecular tool.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>The Glymphatic System &amp; Sleep-Driven Brain Waste Clearance</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/glymphatic-system</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/glymphatic-system</guid>
+      <description>Using live two-photon microscopy in awake and sleeping mice, Maiken Nedergaard&apos;s lab discovered a glial-driven plumbing network (&apos;glymphatic system&apos;) that flushes cerebrospinal fluid through brain tissue—expanding interstitial space by 60% during sleep to wash out toxic metabolites like amyloid-beta.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>The Neanderthal Genome &amp; Ancient Human Interbreeding</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/neanderthal-genome-paleogenomics</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/neanderthal-genome-paleogenomics</guid>
+      <description>Overcoming extreme chemical decay and modern human contamination in 40,000-year-old bones, Svante Pääbo&apos;s team sequenced the draft Neanderthal nuclear genome—proving that modern non-African humans carry 1%–4% Neanderthal DNA from ancient interbreeding, and even discovering an unknown hominin group (Denisovans) from a single pinky bone.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Single-Step Genomic BLUP (ssGBLUP) &amp; the Unified H Matrix</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/single-step-gblup-h-matrix</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/single-step-gblup-h-matrix</guid>
+      <description>Solving the practical crisis of how to evaluate millions of ungenotyped pedigree animals alongside hundreds of thousands of SNP-genotyped animals without multi-step bias, Andrés Legarra, Ignacio Aguilar, and Ignacy Misztal unified the pedigree (A) and genomic (G) matrices into the single H matrix (ssGBLUP).</description>
+      <category>Computing &amp; Mathematics</category>
+    </item>
+    <item>
+      <title>Induced Pluripotent Stem Cells (Yamanaka Factors)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/induced-pluripotent-stem-cells</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/induced-pluripotent-stem-cells</guid>
+      <description>Through an audacious leave-one-out screen of 24 candidate embryonic genes, Kazutoshi Takahashi and Shinya Yamanaka discovered that just four transcription factors (Oct4, Sox2, Klf4, and c-Myc) can rewind adult skin cells all the way back into embryonic-like pluripotent stem cells.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Nucleoside-Modified mRNA Evades Innate Immunity</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/mrna-pseudouridine-modification</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/mrna-pseudouridine-modification</guid>
+      <description>After years of rejected grants and skepticism that synthetic mRNA was too inflammatory to ever become a medicine, Katalin Karikó and Drew Weissman discovered that swapping natural uridine for pseudouridine silences Toll-like receptor immune alarms while dramatically boosting protein production—unlocking modern mRNA vaccines.</description>
+      <category>Medicine &amp; Immunology</category>
+    </item>
+    <item>
+      <title>The Microbial Pangenome, Horizontal Gene Transfer &amp; Ecotype Clusters</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/pangenome-horizontal-gene-transfer</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/pangenome-horizontal-gene-transfer</guid>
+      <description>Comparative sequencing of tens of thousands of microbial genomes overturned the static &apos;species&apos; box—revealing that microbes swap functional building blocks horizontally across a fluid pangenome while their core backbones organize into discrete ~95% ANI ecotype clusters.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Genomic Selection via Dense Genome-Wide SNP Panels</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/genomic-selection-snp-prediction</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/genomic-selection-snp-prediction</guid>
+      <description>Abandoning the failed hunt for a handful of statistically significant &apos;major genes,&apos; Theo Meuwissen, Ben Hayes, and Mike Goddard proved that summing effects across tens of thousands of dense genome-wide markers simultaneously predicts total genetic merit at birth—cutting livestock generation intervals in half.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Genotype-by-Environment (G × E) Reaction Norms &amp; Locally Adapted Breeding</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/gxe-reaction-norm-breeding</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/gxe-reaction-norm-breeding</guid>
+      <description>Building on D. S. Falconer&apos;s insight that the same trait in two environments acts as two distinct correlated traits, Olga Ravagnolo, Ignacy Misztal, and Mathew Littlejohn unlocked weather-linked reaction-norm models and causal heat-tolerance genetics (the SLICK PRLR mutation)—shifting animal breeding from one-size-fits-all national rankings toward environment-specific resilience.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Slime Mold Spatial &amp; Network Computation (Physarum)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/slime-mold-spatial-computation</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/slime-mold-spatial-computation</guid>
+      <description>With zero neurons and no central brain, the giant single-celled slime mold Physarum polycephalum solved shortest-path labyrinths and recreated the fault-tolerant geometry of the Tokyo rail network—proving decentralized biological feedback loops can execute sophisticated spatial optimization.</description>
+      <category>Computing &amp; Mathematics</category>
+    </item>
+    <item>
+      <title>Accelerating Expansion of the Universe (Dark Energy)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/accelerating-universe-dark-energy</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/accelerating-universe-dark-energy</guid>
+      <description>Two rival teams of astronomers set out in the 1990s to measure how fast gravity was slowing down the expansion of the universe—only to discover from distant Type Ia supernovae that cosmic expansion is actually speeding up, driven by a mysterious &apos;dark energy&apos; making up ~68% of the cosmos.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>Adult Neurogenesis: Adult Brains Grow New Neurons</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/adult-neurogenesis</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/adult-neurogenesis</guid>
+      <description>Overturning Santiago Ramón y Cajal&apos;s century-old dictum that the adult brain can never replace lost neurons, Joseph Altman, Fernando Nottebohm, Fred Gage, and Jonas Frisén proved—from radiolabeled rats to Cold War carbon-14 birth-dating in humans—that new neurons are born in the adult hippocampus.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>RNA Interference (Double-Stranded RNA Gene Silencing)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/rna-interference-fire-mello</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/rna-interference-fire-mello</guid>
+      <description>Investigating a bizarre control failure where &apos;sense&apos; RNA silenced a worm gene just as strongly as &apos;antisense&apos; RNA, Andrew Fire and Craig Mello discovered that double-stranded RNA (dsRNA) triggers a catalytic, sequence-specific cellular shredding machine—unlocking RNAi therapeutics and functional genomics.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Cancer Checkpoint Immunotherapy (CTLA-4 &amp; PD-1)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/cancer-checkpoint-immunotherapy</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/cancer-checkpoint-immunotherapy</guid>
+      <description>Instead of poisoning tumors directly with chemotherapy or pushing harder on the immune system&apos;s gas pedal, James Allison and Tasuku Honjo discovered molecular &apos;brakes&apos; on T cells (CTLA-4 and PD-1)—proving that blocking those brakes unleashes a patient&apos;s own immune system to eradicate previously incurable cancers.</description>
+      <category>Medicine &amp; Immunology</category>
+    </item>
+    <item>
+      <title>First Exoplanet Orbiting a Sun-Like Star (51 Pegasi b)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/exoplanet-51-pegasi-b</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/exoplanet-51-pegasi-b</guid>
+      <description>Using a custom fiber-fed echelle spectrograph in southern France, Michel Mayor and PhD student Didier Queloz detected a Jupiter-sized planet whipping around a Sun-like star every 4.2 days—shattering planet-formation dogma and launching the exoplanet revolution that has now uncovered over 5,500 worlds.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>Quorum Sensing: Bacteria Communicate Chemically</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/quorum-sensing-bacterial-communication</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/quorum-sensing-bacterial-communication</guid>
+      <description>Investigating why bioluminescent ocean bacteria only switch on their glow when packed densely inside a squid&apos;s light organ, Kenneth Nealson, Woody Hastings, Peter Greenberg, and Bonnie Bassler discovered that bacteria speak a chemical language (&apos;quorum sensing&apos;) to count their numbers and act as coordinated multicellular collectives.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>MicroRNAs &amp; Post-Transcriptional Gene Regulation</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/microrna-gene-regulation</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/microrna-gene-regulation</guid>
+      <description>Studying developmental timing mutants in a 1-millimeter roundworm, Victor Ambros and Gary Ruvkun uncovered an entirely unknown class of tiny ~22-nucleotide non-coding RNAs—dismissed for seven years as a worm oddity until the discovery of let-7 proved microRNAs regulate gene expression across all animals, including humans.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Single-Electron Double-Slit Quantum Interference</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/single-electron-double-slit</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/single-electron-double-slit</guid>
+      <description>Voted by physicists as &apos;the most beautiful experiment in physics,&apos; Claus Jönsson, Pier Giorgio Merli&apos;s Bologna group, and Akira Tonomura&apos;s Hitachi lab turned Richard Feynman&apos;s famous thought experiment into reality—firing electrons strictly one at a time and watching each individual dot slowly assemble a wave interference pattern.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>Polymerase Chain Reaction (PCR)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/pcr-polymerase-chain-reaction</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/pcr-polymerase-chain-reaction</guid>
+      <description>Combining thermal cycling, flanking synthetic primers, and a heat-loving enzyme isolated from Yellowstone hot springs (Taq polymerase), Kary Mullis and Cetus scientists turned a single trace molecule of DNA into billions of exact copies in two hours—powering modern diagnostics, forensics, and genomics.</description>
+      <category>Chemistry &amp; Materials</category>
+    </item>
+    <item>
+      <title>Helicobacter pylori Causes Peptic Ulcers</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/helicobacter-pylori-ulcers</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/helicobacter-pylori-ulcers</guid>
+      <description>Overturning a century of medical dogma that stress and spicy food caused stomach ulcers, Robin Warren and Barry Marshall accidentally cultured a spiral bacterium over Easter weekend—and Marshall drank a live broth of it himself to fulfill Koch&apos;s postulates.</description>
+      <category>Medicine &amp; Immunology</category>
+    </item>
+    <item>
+      <title>Experimental Violation of Bell&apos;s Inequality (Quantum Entanglement)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/bell-inequality-quantum-entanglement</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/bell-inequality-quantum-entanglement</guid>
+      <description>Turning the famous 1935 Einstein–Bohr philosophical debate into a tabletop lab test, John Clauser, Alain Aspect, and Anton Zeilinger measured entangled photon pairs and proved that nature decisively violates Bell&apos;s inequality—ruling out Einstein&apos;s &apos;local hidden variables&apos; and launching quantum information science.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>Prions: Infectious Disease Without DNA or RNA</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/prions-infectious-proteins</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/prions-infectious-proteins</guid>
+      <description>Defying the central dogma that every infectious pathogen must carry DNA or RNA, Stanley Prusiner isolated the scrapie agent and showed it is a misfolded host protein (&apos;prion&apos;) that propagates by templating healthy copies of itself to misfold—explaining Creutzfeldt-Jakob and mad cow disease.</description>
+      <category>Medicine &amp; Immunology</category>
+    </item>
+    <item>
+      <title>Deep-Sea Hydrothermal Vents &amp; Sunlight-Free Chemosynthesis</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/deep-sea-hydrothermal-chemosynthesis</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/deep-sea-hydrothermal-chemosynthesis</guid>
+      <description>Diving 2.5 kilometers into pitch-black volcanic rifts along the Galápagos seafloor in the submersible Alvin, geologists stunned biology by finding lush oases of 6-foot tube worms and giant clams thriving completely without sunlight—powered by symbiotic sulfur-oxidizing bacteria.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Discovery of Archaea: The Third Domain of Life</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/archaea-third-domain-of-life</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/archaea-third-domain-of-life</guid>
+      <description>By painstakingly comparing 16S ribosomal RNA fingerprints across organisms, Carl Woese and George Fox shattered biology&apos;s century-old two-empire division (prokaryotes vs. eukaryotes)—discovering an entire hidden domain of life (Archaea) as distinct from bacteria as humans are.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Pedigree BLUP &amp; Mixed Model Equations in Animal Breeding</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/blup-mixed-model-breeding</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/blup-mixed-model-breeding</guid>
+      <description>Solving the messy statistical problem of comparing animals raised across different farms, years, and management regimes, Charles Roy Henderson invented Mixed Model Equations, Best Linear Unbiased Prediction (BLUP), and the fast pedigree-inverse (A^-1) algorithm—quietly transforming global livestock breeding and doubling dairy productivity.</description>
+      <category>Computing &amp; Mathematics</category>
+    </item>
+    <item>
+      <title>Endosymbiotic Origin of Mitochondria &amp; Chloroplasts</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/endosymbiotic-theory</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/endosymbiotic-theory</guid>
+      <description>After ~15 journals rejected her manuscript, Lynn Margulis proposed that the powerhouses of complex cells—mitochondria and chloroplasts—began billions of years ago as free-living bacteria engulfed by host cells, a radical evolutionary merger later proved decisively by ribosomal RNA sequencing.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Discovery of the Cosmic Microwave Background (CMB)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/cosmic-microwave-background</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/cosmic-microwave-background</guid>
+      <description>While trying to eliminate a persistent 3.5 K microwave hiss from a Bell Labs horn antenna—even scrubbing out pigeon droppings—Arno Penzias and Robert Wilson accidentally detected the thermal afterglow of the Big Bang, settling the fiercest debate in 20th-century cosmology.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>Plate Tectonics &amp; Seafloor Magnetic Stripes</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/plate-tectonics-seafloor-spreading</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/plate-tectonics-seafloor-spreading</guid>
+      <description>After half a century of mocking Alfred Wegener&apos;s &apos;continental drift,&apos; geology was overturned overnight when Marie Tharp&apos;s ocean-floor rift maps and shipboard magnetometer surveys revealed symmetric zebra stripes of reversed magnetism frozen into spreading volcanic seafloors.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>Structure of the DNA Double Helix</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/dna-double-helix</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/dna-double-helix</guid>
+      <description>Combining Rosalind Franklin and Raymond Gosling&apos;s precision X-ray fiber diffraction (Photo 51), Erwin Chargaff&apos;s base-ratio rules, and stereochemical modeling, James Watson and Francis Crick deduced the antiparallel double-helical structure of DNA—immediately revealing how genetic information copies itself.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Jumping Genes (Mobile Genetic Elements)</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/mobile-genetic-elements-transposons</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/mobile-genetic-elements-transposons</guid>
+      <description>Years before the structure of DNA was even known, Barbara McClintock tracked speckled maize kernels and stained chromosomes under a light microscope to prove that genes are not fixed beads on a string—mobile genetic elements (&apos;transposons&apos;) physically jump to new locations and switch nearby genes on and off.</description>
+      <category>Neuroscience &amp; Biology</category>
+    </item>
+    <item>
+      <title>Invention of the Transistor &amp; Solid-State Electronics</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/transistor-solid-state-electronics</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/transistor-solid-state-electronics</guid>
+      <description>With a paperclip spring, a tiny wedge of gold foil, and a fingernail-sized slab of germanium crystal at Bell Labs, John Bardeen and Walter Brattain demonstrated the first solid-state electrical amplifier—replacing fragile, glowing vacuum tubes and launching the entire digital computing age.</description>
+      <category>Computing &amp; Mathematics</category>
+    </item>
+    <item>
+      <title>The Expanding Universe &amp; Cepheid Standard Candles</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/expanding-universe-hubble-leavitt</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/expanding-universe-hubble-leavitt</guid>
+      <description>Combining Henrietta Swan Leavitt&apos;s Cepheid period-luminosity law, Vesto Slipher&apos;s galaxy redshifts, and Georges Lemaître&apos;s relativistic theory, Edwin Hubble measured distances to distant galaxies—proving both that the Milky Way is just one of billions of galaxies and that space itself is expanding.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>Penicillin &amp; the Dawn of the Antibiotic Era</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/penicillin-antibiotic-era</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/penicillin-antibiotic-era</guid>
+      <description>Beginning with a stray mold colony on an unwashed Staphylococcus Petri dish in 1928—and rescued from oblivion a decade later by Howard Florey, Ernst Chain, and Norman Heatley&apos;s improvised bedpan-and-milk-churn purification—penicillin proved microbial chemistry could cure lethal systemic bacterial infections.</description>
+      <category>Medicine &amp; Immunology</category>
+    </item>
+    <item>
+      <title>General Relativity &amp; the 1919 Solar Eclipse</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/general-relativity-eclipse-1919</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/general-relativity-eclipse-1919</guid>
+      <description>Months after World War I ended, British astronomers sailed to Brazil and Príncipe Island to photograph stars grazing the eclipsed Sun—measuring a 1.75-arcsecond deflection of starlight that overthrew Newton&apos;s 230-year-old theory of gravity and made Albert Einstein a household name overnight.</description>
+      <category>Physics &amp; Cosmology</category>
+    </item>
+    <item>
+      <title>Germ Theory &amp; the Swan-Neck Flask Experiment</title>
+      <link>https://jordangumm.github.io/signal-of-discovery/discoveries/germ-theory-pasteur</link>
+      <guid>https://jordangumm.github.io/signal-of-discovery/discoveries/germ-theory-pasteur</guid>
+      <description>With an elegantly simple curved glass neck that let air flow freely in while trapping airborne dust and microbes, Louis Pasteur decisively refuted the 2,000-year-old doctrine of spontaneous generation—laying the experimental foundation for germ theory, antiseptic surgery, and modern microbiology.</description>
+      <category>Medicine &amp; Immunology</category>
+    </item>
+  </channel>
+</rss>
